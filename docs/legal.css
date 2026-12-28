@@ -1,0 +1,17 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #1d1030; color: #e3d9ee; font: 17px/1.65 Inter, system-ui, sans-serif; overflow-wrap: break-word; }
+header, main, footer { max-width: 720px; margin: auto; padding: 20px; }
+header a { font: 500 25px "Playfair Display", Georgia, serif; color: #e3d9ee; text-decoration: none; }
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; line-height: 1.2; color: #f6f1fb; }
+h1 { font-size: clamp(36px, 6vw, 50px); margin: 32px 0 16px; }
+h2 { font-size: 26px; margin: 40px 0 8px; }
+h3 { font-size: 20px; margin: 24px 0 4px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 14px; padding-left: 24px; }
+a { color: #dcb65a; }
+a:focus-visible { outline: 2px solid #dcb65a; outline-offset: 4px; }
+footer { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 40px; border-top: 1px solid #4b3569; font-size: 15px; }
+footer a { min-height: 44px; display: inline-flex; align-items: center; color: #e3d9ee; }
+.stand { margin-top: 32px; }
+.stand p { font: 400 clamp(20px, 2.6vw, 24px)/1.45 "Playfair Display", Georgia, serif; color: #f6f1fb; margin: 0; padding: 20px 0; border-top: 1px solid #4b3569; }
