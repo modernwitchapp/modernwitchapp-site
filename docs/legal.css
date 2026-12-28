@@ -15,3 +15,6 @@ footer { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 40px; border-t
 footer a { min-height: 44px; display: inline-flex; align-items: center; color: #e3d9ee; }
 .stand { margin-top: 32px; }
 .stand p { font: 400 clamp(20px, 2.6vw, 24px)/1.45 "Playfair Display", Georgia, serif; color: #f6f1fb; margin: 0; padding: 20px 0; border-top: 1px solid #4b3569; }
+.skip { position: absolute; left: 20px; top: -80px; z-index: 10; padding: 12px 20px; border-radius: 8px; background: #dcb65a; color: #1d1030; font-weight: 600; }
+.skip:focus { top: 12px; }
+main:focus { outline: none; }
