@@ -64,6 +64,14 @@
     .stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     .hero .in > div { position: relative; }
     .btn { display: inline-flex; align-items: center; min-height: 52px; margin-top: 30px; padding: 0 30px; border-radius: 26px; background: var(--gold); color: #1d1030; font-weight: 600; text-decoration: none; }
+    .btn.big { min-height: 64px; margin-top: 0; padding: 0 44px; border-radius: 32px; font-size: 21px; box-shadow: 0 0 34px #dcb65a73; }
+    header .btn.small { min-height: 44px; margin: 0; padding: 0 20px; color: #1d1030; white-space: nowrap; }
+    header .btn.small:hover { color: #1d1030; }
+    .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 32px; }
+    .more { min-height: 44px; display: inline-flex; align-items: center; }
+    .note { margin-top: 16px; font-size: 15px; color: var(--soft); }
+    .open { background: var(--plum); }
+    .open .in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px; }
     .btn:hover { background: #ecd08a; }
 
     .app { background: var(--plum); }
@@ -114,6 +122,8 @@
     @media (max-width: 1000px) { .cats ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (max-width: 760px) {
       .hero .in, .spell .in, .letter .in, .values ul { grid-template-columns: minmax(0, 1fr); }
+      nav { gap: 12px; width: 100%; justify-content: space-between; }
+      header .btn.small { flex: none; padding: 0 14px; }
       .hero .in > img { order: -1; max-width: 440px; margin: auto; }
       .cats ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; }
       .cats li h3 { font-size: 19px; }
@@ -133,6 +143,7 @@
         <a href="#inside">Inside</a>
         <a href="#spells">Spells</a>
         <a href="#creator">Creator</a>
+        <a class="btn small" href="https://magic-spells-guide.deploypad.app/">Open the app</a>
       </nav>
     </div>
   </header>
@@ -144,7 +155,8 @@
         <div>
           <h1>Modern Witch <br />Digital Spellbook</h1>
           <p class="lead">Explore a curated library of spells, magical correspondences, guided rituals, and your personal grimoire, all in one beautifully designed app.</p>
-          <a class="btn" href="#inside">See what’s inside</a>
+          <div class="acts"><a class="btn big" href="https://magic-spells-guide.deploypad.app/">Open the app</a><a class="more" href="#inside">See what’s inside</a></div>
+          <p class="note">Opens in your browser. Nothing to download.</p>
         </div>
         <img src="img/hat.webp" width="580" height="395" alt="A deep violet witch’s hat with a silver band and a bright star at its tip" />
       </div>
@@ -282,11 +294,18 @@
       </div>
     </section>
 
+    <section class="band open">
+      <div class="in">
+        <h2>Begin with today’s spell</h2>
+        <a class="btn big" href="https://magic-spells-guide.deploypad.app/">Open the app</a>
+      </div>
+    </section>
+
     <section class="band soon">
       <div class="in">
         <div>
           <h2>Questions or support?</h2>
-          <p>The app is being prepared for release. Have a question about Modern Witch or need assistance? We’d love to hear from you.</p>
+          <p>Have a question about Modern Witch or need assistance? We’d love to hear from you.</p>
         </div>
         <a href="mailto:support@modernwitchapp.com">support@modernwitchapp.com</a>
       </div>
