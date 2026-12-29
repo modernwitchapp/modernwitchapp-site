@@ -85,9 +85,9 @@
     .cats li img { width: 100%; border-radius: 14px; }
     .cats li h3 { margin: 16px 0 6px; }
     .cats li p { color: var(--soft); font-size: 16px; line-height: 1.5; }
-    .cats .sum { background: var(--gold); color: #1d1030; border-radius: 14px; padding: 24px; aspect-ratio: 1; display: flex; flex-direction: column; justify-content: flex-end; }
+    .cats .sum { background: var(--gold); color: #1d1030; border-radius: 14px; padding: 24px 32px; grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
     .sum b { font: 500 clamp(58px, 7vw, 92px)/1 var(--display); font-variant-numeric: lining-nums; }
-    .cats .sum p { color: #1d1030; margin-top: 8px; }
+    .cats .sum p { color: #1d1030; }
 
     .spell .in { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px clamp(32px, 6vw, 88px); align-items: start; }
     .page { background: #efe6f7; color: #2a1a40; border-radius: 6px 22px 22px 6px; padding: clamp(24px, 4vw, 46px); box-shadow: -10px 0 0 #c7b4da, 0 24px 50px #0d071799; }
@@ -190,7 +190,7 @@
 
     <section class="band cats" id="spells">
       <div class="in">
-        <h2>Eleven kinds of magic</h2>
+        <h2>Twelve kinds of magic</h2>
         <p class="lead">A curated grimoire shaped by tradition and experience.</p>
         <ul>
         <li>
@@ -247,6 +247,11 @@
           <img src="img/wealth.webp" width="370" height="370" alt="" loading="lazy" />
           <h3>Wealth, Opportunity &amp; Success</h3>
           <p>Rituals that attract momentum, pathways, and prosperous expansion.</p>
+        </li>
+        <li>
+          <img src="img/hearth.webp" width="370" height="370" alt="" loading="lazy" />
+          <h3>Home, Hearth &amp; Domestic Magic</h3>
+          <p>Workings that bring harmony to your space.</p>
         </li>
         <li class="sum"><b>138</b><p>original spells across twelve categories</p></li>
         </ul>
